@@ -1,0 +1,21 @@
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    line-height:1.6;
+    background-color:#b9c9cc;
+    color:#b86f75;
+}
+header{
+    background: #e0ffdc;
+    color: rgb(20, 16, 78);
+    text-align:center;
+    padding: 2rem;
+
+}
+nav{
+    background: #be7171;
+    padding: 0.5rem;
+    text-align: center;
+    
+}
